@@ -1,0 +1,36 @@
+{
+  "data_source": "synthetic",
+  "config": {
+    "duration": 600,
+    "arrival_rate": 2.0,
+    "informed_fraction": 0.2,
+    "volatility": 0.8,
+    "half_spread": 2,
+    "skew": 0.15,
+    "position_limit": 40,
+    "fee_per_unit": 0.0,
+    "queue_ahead": 3
+  },
+  "sessions": 200,
+  "means": {
+    "skewed": {
+      "inventory_variance": 15.854443475553813,
+      "fills": 882.68,
+      "spread_capture_per_fill": 1.910595083993579,
+      "terminal_inventory": -0.2,
+      "pnl_ticks": 1288.4315495479243
+    },
+    "symmetric": {
+      "inventory_variance": 96.6973951535769,
+      "fills": 794.03,
+      "spread_capture_per_fill": 1.9996724422862904,
+      "terminal_inventory": 1.37,
+      "pnl_ticks": 1247.5196637428965
+    }
+  },
+  "paired_mean_pnl_difference_ticks": 40.91188580502766,
+  "paired_mean_pnl_difference_90pct_bootstrap_interval": [
+    -55.74963610236713,
+    137.4352232235468
+  ]
+}
