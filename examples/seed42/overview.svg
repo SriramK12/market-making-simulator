@@ -677,10 +677,10 @@ L 849.6975 247.16
    </g>
   </g>
   <g id="text_30">
-   <text style="font-weight: 700; font-size: 15px; font-family: 'DejaVu Sans'; text-anchor: middle" x="428.4975" y="18.597656" transform="rotate(-0 428.4975 18.597656)">Market-making strategies · paired synthetic sessions</text>
+   <text style="font-weight: 700; font-size: 15px; font-family: 'DejaVu Sans'; text-anchor: middle" x="428.4975" y="18.597656" transform="rotate(-0 428.4975 18.597656)">Market-making strategies · paired demo sessions</text>
   </g>
   <g id="text_31">
-   <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #555555" x="428.4975" y="286.56" transform="rotate(-0 428.4975 286.56)">Synthetic demonstration · seed 42 by default · conditional on model assumptions</text>
+   <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #555555" x="428.4975" y="286.56" transform="rotate(-0 428.4975 286.56)">Demo data · seed 42 by default · conditional on model assumptions</text>
   </g>
  </g>
  <defs>

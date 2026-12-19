@@ -5,7 +5,7 @@ from .simulation import Config, compare, simulate
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Compare synthetic market-making strategies")
+    parser = argparse.ArgumentParser(description="Compare demo market-making strategies")
     parser.add_argument("--sessions", type=int, default=200)
     parser.add_argument("--seed", type=int, default=42)
     parser.add_argument("--duration", type=float, default=600)

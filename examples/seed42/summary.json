@@ -1,5 +1,5 @@
 {
-  "data_source": "synthetic",
+  "data_source": "demo",
   "config": {
     "duration": 600,
     "arrival_rate": 2.0,

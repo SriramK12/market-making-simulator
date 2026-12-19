@@ -21,9 +21,9 @@ for ax, column, label in zip(axes, ["inventory_variance", "spread_capture_per_fi
     ax.boxplot(groups, tick_labels=["Symmetric", "Skewed"], showfliers=False)
     ax.set_title(label, fontsize=10)
     ax.grid(axis="y", alpha=.2)
-TITLE = "Market-making strategies · paired synthetic sessions"
+TITLE = "Market-making strategies · paired demo sessions"
 
 fig.suptitle(TITLE, fontsize=15, fontweight="bold")
-fig.text(.5, .01, "Synthetic demonstration · seed 42 by default · conditional on model assumptions", ha="center", fontsize=9, color="#555")
+fig.text(.5, .01, "Demo data · seed 42 by default · conditional on model assumptions", ha="center", fontsize=9, color="#555")
 fig.tight_layout(rect=[0, .05, 1, .93])
 fig.savefig(root / "overview.svg", bbox_inches="tight", metadata={"Date": None})

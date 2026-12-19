@@ -1,4 +1,4 @@
-"""Paired Monte Carlo experiments on a deliberately simplified synthetic market."""
+"""Paired Monte Carlo experiments on a deliberately simplified demo market."""
 from dataclasses import dataclass, asdict, replace
 import numpy as np
 import pandas as pd
@@ -109,7 +109,7 @@ def compare(sessions=200, seed=42, config=Config()):
     differences = (paired.skewed - paired.symmetric).to_numpy()
     rng = np.random.default_rng(seed + 100000)
     bootstrap = rng.choice(differences, (2000, sessions)).mean(axis=1)
-    report = {"data_source": "synthetic", "config": asdict(config), "sessions": sessions,
+    report = {"data_source": "demo", "config": asdict(config), "sessions": sessions,
               "means": means.to_dict(orient="index"),
               "paired_mean_pnl_difference_ticks": float(differences.mean()),
               "paired_mean_pnl_difference_90pct_bootstrap_interval": np.quantile(bootstrap, [0.05, 0.95]).tolist()}

@@ -1,4 +1,4 @@
-"""Synthetic market-making experiments."""
+"""Demo market-making experiments."""
 from .book import OrderBook
 from .simulation import Config, simulate, compare
 
